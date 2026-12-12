@@ -1,0 +1,23 @@
+{
+  "name": "dotway",
+  "displayName": "Dotway",
+  "version": "0.1.0",
+  "description": "Search and read your saved Dotway dots from your connected iCloud library in Grok Bot.",
+  "author": {
+    "name": "Dotway",
+    "url": "https://www.dotway.me"
+  },
+  "homepage": "https://www.dotway.me",
+  "license": "MIT",
+  "keywords": [
+    "dotway",
+    "dots",
+    "bookmarks",
+    "icloud",
+    "research",
+    "mcp"
+  ],
+  "logo": "assets/logo.png",
+  "skills": "./skills/",
+  "mcpServers": "./mcp.json"
+}
